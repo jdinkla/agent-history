@@ -1,4 +1,4 @@
-# justfile for claude-history — extract and reflect on Claude Code session history
+# justfile for agent-history — extract and reflect on Claude Code session history
 # Run `just --list` to see all targets, e.g. `just days 3 md`
 
 # --- Dev ---

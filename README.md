@@ -1,4 +1,4 @@
-# `claude-history` and `codex-history` — Local AI session history
+# agent-history — `claude-history` and `codex-history`
 
 Two command-line tools that extract and display prompt/answer history from **Claude Code** and **Codex** sessions. They read local transcripts, filter by date and project, and render plain text, Markdown, JSON, JSON Lines, or a self-contained interactive HTML page.
 
@@ -33,7 +33,7 @@ codex-history --days 7 --project my-app --json
 codex-history --days 30 --html > codex-history.html
 ```
 
-To remove both commands: `uv tool uninstall claude-history`.
+To remove both commands: `uv tool uninstall agent-history`.
 
 The scripts also run without installation:
 
@@ -95,7 +95,7 @@ image-only messages have no extractable text. Codex's transcript format can chan
 Codex exports can also feed `build_table.py`, `stats.py`, and `reflect_metrics.py`:
 
 ```bash
-codex-history --days 30 --max-chars 0 --json | python3 /path/to/claude-history/src/stats.py
+codex-history --days 30 --max-chars 0 --json | python3 /path/to/agent-history/src/stats.py
 ```
 
 The full extraction rules are in [`specs/CODEX_HISTORY.md`](specs/CODEX_HISTORY.md).

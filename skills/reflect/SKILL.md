@@ -24,7 +24,7 @@ user explicitly asks for it.
 
 ## Step 1 — Prepare the evidence (deterministic)
 
-The skill is installed as a symlink into the `claude-history` repo
+The skill is installed as a symlink into the `agent-history` repo
 (`just install-skill`), so resolve the repo root from the symlink and run:
 
 ```bash
